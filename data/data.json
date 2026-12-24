@@ -1,21 +1,50 @@
 {
-  "last_updated": "2026-12-23T11:56:34.857929",
+  "last_updated": "2026-12-24T12:01:36.241411",
   "current_metrics": {
     "vo2max_running": null,
     "race_prediction_5k_sec": 1040,
-    "race_prediction_10k_sec": 2180,
-    "race_prediction_half_marathon_sec": 4904,
-    "race_prediction_marathon_sec": 10884,
+    "race_prediction_10k_sec": 2181,
+    "race_prediction_half_marathon_sec": 4905,
+    "race_prediction_marathon_sec": 10887,
     "endurance_score": null,
     "hill_score": null
   },
   "daily": [
     {
+      "date": "2026-12-24",
+      "resting_hr": 60,
+      "steps": 19,
+      "calories_total": 4.0,
+      "calories_active": 0.0,
+      "floors_climbed": null,
+      "intensity_minutes_moderate": null,
+      "intensity_minutes_vigorous": null,
+      "sleep_hours": 7.78,
+      "sleep_score": 81,
+      "sleep_deep_min": 115.0,
+      "sleep_light_min": 286.0,
+      "sleep_rem_min": 66.0,
+      "sleep_awake_min": 3.0,
+      "hrv": 49,
+      "hrv_status": "UNBALANCED",
+      "body_battery_min": 5,
+      "body_battery_max": 5,
+      "body_battery_charged": 0,
+      "body_battery_drained": 0,
+      "stress_avg": 54,
+      "stress_max": 60,
+      "respiration_avg": 13.0,
+      "spo2_avg": null,
+      "spo2_lowest": null,
+      "training_readiness_score": 43,
+      "training_readiness_level": "LOW"
+    },
+    {
       "date": "2026-12-23",
       "resting_hr": 59,
-      "steps": 864,
-      "calories_total": 752.0,
-      "calories_active": 23.0,
+      "steps": 3611,
+      "calories_total": 3524.0,
+      "calories_active": 1363.0,
       "floors_climbed": null,
       "intensity_minutes_moderate": null,
       "intensity_minutes_vigorous": null,
@@ -27,17 +56,17 @@
       "sleep_awake_min": 4.0,
       "hrv": 46,
       "hrv_status": "UNBALANCED",
-      "body_battery_min": 16,
+      "body_battery_min": 5,
       "body_battery_max": 39,
       "body_battery_charged": 23,
-      "body_battery_drained": 6,
-      "stress_avg": 33,
-      "stress_max": 93,
+      "body_battery_drained": 34,
+      "stress_avg": 39,
+      "stress_max": 98,
       "respiration_avg": 14.0,
       "spo2_avg": null,
       "spo2_lowest": null,
-      "training_readiness_score": 20,
-      "training_readiness_level": "POOR"
+      "training_readiness_score": 26,
+      "training_readiness_level": "LOW"
     },
     {
       "date": "2026-12-22",
@@ -1720,38 +1749,171 @@
       "spo2_lowest": null,
       "training_readiness_score": 75,
       "training_readiness_level": "HIGH"
-    },
-    {
-      "date": "2026-10-25",
-      "resting_hr": 53,
-      "steps": 15273,
-      "calories_total": 3184.0,
-      "calories_active": 907.0,
-      "floors_climbed": null,
-      "intensity_minutes_moderate": null,
-      "intensity_minutes_vigorous": null,
-      "sleep_hours": 8.1,
-      "sleep_score": 64,
-      "sleep_deep_min": 122.0,
-      "sleep_light_min": 344.0,
-      "sleep_rem_min": 20.0,
-      "sleep_awake_min": 39.0,
-      "hrv": 61,
-      "hrv_status": "BALANCED",
-      "body_battery_min": 21,
-      "body_battery_max": 81,
-      "body_battery_charged": 67,
-      "body_battery_drained": 63,
-      "stress_avg": 27,
-      "stress_max": 94,
-      "respiration_avg": 13.0,
-      "spo2_avg": null,
-      "spo2_lowest": null,
-      "training_readiness_score": 52,
-      "training_readiness_level": "MODERATE"
     }
   ],
   "activities": [
+    {
+      "id": 25484641939,
+      "date": "2026-12-23",
+      "type": "resort_skiing",
+      "name": "Livigno Sci",
+      "distance_km": 74.31,
+      "duration_min": 323.0,
+      "avg_pace_min_km": "4:20",
+      "avg_hr": 101.0,
+      "max_hr": 157.0,
+      "elevation_gain": 8175.0,
+      "elevation_loss": 8248.0,
+      "calories": 1697.0,
+      "avg_cadence": null,
+      "vo2max_estimate": null,
+      "training_effect_aerobic": 1.2999999523162842,
+      "training_effect_anaerobic": 1.7000000476837158,
+      "hr_zones": [
+        {
+          "zone": 1,
+          "seconds": 8787.746
+        },
+        {
+          "zone": 2,
+          "seconds": 596.999
+        },
+        {
+          "zone": 3,
+          "seconds": 0.0
+        },
+        {
+          "zone": 4,
+          "seconds": 0.0
+        },
+        {
+          "zone": 5,
+          "seconds": 0.0
+        }
+      ],
+      "splits": [
+        {
+          "lap": 1,
+          "distance_km": 2.03,
+          "duration_min": 11.33,
+          "avg_hr": 93.0
+        },
+        {
+          "lap": 2,
+          "distance_km": 2.1,
+          "duration_min": 8.97,
+          "avg_hr": 95.0
+        },
+        {
+          "lap": 3,
+          "distance_km": 2.43,
+          "duration_min": 9.3,
+          "avg_hr": 97.0
+        },
+        {
+          "lap": 4,
+          "distance_km": 3.31,
+          "duration_min": 11.87,
+          "avg_hr": 92.0
+        },
+        {
+          "lap": 5,
+          "distance_km": 3.24,
+          "duration_min": 10.05,
+          "avg_hr": 99.0
+        },
+        {
+          "lap": 6,
+          "distance_km": 3.25,
+          "duration_min": 10.05,
+          "avg_hr": 98.0
+        },
+        {
+          "lap": 7,
+          "distance_km": 3.31,
+          "duration_min": 10.8,
+          "avg_hr": 101.0
+        },
+        {
+          "lap": 8,
+          "distance_km": 4.04,
+          "duration_min": 12.97,
+          "avg_hr": 102.0
+        },
+        {
+          "lap": 9,
+          "distance_km": 4.93,
+          "duration_min": 14.12,
+          "avg_hr": 104.0
+        },
+        {
+          "lap": 10,
+          "distance_km": 5.75,
+          "duration_min": 31.53,
+          "avg_hr": 96.0
+        },
+        {
+          "lap": 11,
+          "distance_km": 4.06,
+          "duration_min": 10.25,
+          "avg_hr": 83.0
+        },
+        {
+          "lap": 12,
+          "distance_km": 5.79,
+          "duration_min": 38.2,
+          "avg_hr": 103.0
+        },
+        {
+          "lap": 13,
+          "distance_km": 1.48,
+          "duration_min": 5.85,
+          "avg_hr": 91.0
+        },
+        {
+          "lap": 14,
+          "distance_km": 3.17,
+          "duration_min": 19.12,
+          "avg_hr": 107.0
+        },
+        {
+          "lap": 15,
+          "distance_km": 2.49,
+          "duration_min": 17.35,
+          "avg_hr": 101.0
+        },
+        {
+          "lap": 16,
+          "distance_km": 3.39,
+          "duration_min": 10.72,
+          "avg_hr": 103.0
+        },
+        {
+          "lap": 17,
+          "distance_km": 7.35,
+          "duration_min": 35.28,
+          "avg_hr": 112.0
+        },
+        {
+          "lap": 18,
+          "distance_km": 3.56,
+          "duration_min": 20.72,
+          "avg_hr": 100.0
+        },
+        {
+          "lap": 19,
+          "distance_km": 3.33,
+          "duration_min": 14.38,
+          "avg_hr": 108.0
+        },
+        {
+          "lap": 20,
+          "distance_km": 5.31,
+          "duration_min": 20.14,
+          "avg_hr": 107.0
+        }
+      ]
+    },
     {
       "id": 25473841675,
       "date": "2026-12-22",
@@ -4419,60 +4581,6 @@
           "distance_km": null,
           "duration_min": 90.96,
           "avg_hr": 105.0
-        }
-      ]
-    },
-    {
-      "id": 25204292324,
-      "date": "2026-11-26",
-      "type": "running",
-      "name": "Milano Corsa",
-      "distance_km": 1.79,
-      "duration_min": 11.2,
-      "avg_pace_min_km": "6:13",
-      "avg_hr": 153.0,
-      "max_hr": 164.0,
-      "elevation_gain": 1.0,
-      "elevation_loss": 0.0,
-      "calories": 151.0,
-      "avg_cadence": 156.78125,
-      "vo2max_estimate": 61.0,
-      "training_effect_aerobic": 2.0,
-      "training_effect_anaerobic": 0.0,
-      "hr_zones": [
-        {
-          "zone": 1,
-          "seconds": 34.994
-        },
-        {
-          "zone": 2,
-          "seconds": 623.435
-        },
-        {
-          "zone": 3,
-          "seconds": 10.63
-        },
-        {
-          "zone": 4,
-          "seconds": 0.0
-        },
-        {
-          "zone": 5,
-          "seconds": 0.0
-        }
-      ],
-      "splits": [
-        {
-          "lap": 1,
-          "distance_km": 1.0,
-          "duration_min": 6.5,
-          "avg_hr": 152.0
-        },
-        {
-          "lap": 2,
-          "distance_km": 0.79,
-          "duration_min": 4.65,
-          "avg_hr": 154.0
         }
       ]
     }
